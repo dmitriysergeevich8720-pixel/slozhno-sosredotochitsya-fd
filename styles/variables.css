@@ -2,3 +2,8 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --cover-image: url(../images/cover-image-dark.png);
+  --accent-color: #FF0070;
+  --color-text-card: #F1B2CE;
+}

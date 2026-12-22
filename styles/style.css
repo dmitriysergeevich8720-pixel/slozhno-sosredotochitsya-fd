@@ -2,4 +2,348 @@
 
 .page {
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  background-image: var(--cover-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 25px;
+}
+
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 25px;
+}
+
+.decorated-zone::before {
+  top: 10px;
+  right: 10px;
+  border-top: 1px solid var(--accent-color);
+  border-right: 1px solid var(--accent-color);
+}
+
+.header {
+  display: grid;
+  grid-template-rows: 1fr min-content 1fr;
+  align-items: center;
+  height: 100vh;
+  min-height: 668px;
+  padding: 10px;
+  margin-bottom: 40px;
+}
+
+.header__decorated-text {
+  position: absolute;
+  top: 10px;
+  right: 19px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent-color);
+  font-size: 18px;
+  line-height: 25px;
+  text-transform: uppercase;
+}
+
+.title-decor {
+  color: #000028;
+  background-color: var(--accent-color);
+}
+
+.header__decorated-text::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  box-shadow: 0 0 4px 2px var(--accent-color);
+}
+
+.header__theme-menu {
+  justify-self: end;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 70px;
+  height: 26px;
+  padding: 0 13px;
+  border: 1px solid transparent;
+  color: var(--accent-color);
+  font-size: 18px;
+  line-height: 1;
+  text-transform: lowercase;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+  border-color: rgb(255 0 112 / 0.4);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom-color: currentColor;
+}
+
+.header__theme-menu-button_active {
+  border-color: currentColor;
+  pointer-events: none;
+}
+
+.header__title {
+  color: #db00ff;
+  font-weight: 700;
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+  text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.header__text {
+  justify-self: end;
+  width: 100%;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 23.4px;
+}
+
+.decorated-zone::after {
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 1px solid var(--accent-color);
+  border-left: 1px solid var(--accent-color);
+}
+
+/* секция с контентом */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  padding: 0 10px;
+  margin-bottom: 40px;
+}
+
+.section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.section__title {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 23.4px;
+  color: var(--accent-color);
+}
+
+.section__subtitle {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 23.4px;
+}
+
+.section__content {
+  display: grid;
+  grid-column: 1fr;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card__title {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 23.4px;
+}
+
+.card__title_regular {
+  font-weight: 400;
+}
+
+.card__text {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 23.4px;
+  color: var(--color-text-card);
+}
+
+.card__link {
+  cursor: pointer;
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.card__link:hover {
+  border-bottom: 1px solid currentColor;
+}
+
+.card__link:focus-visible {
+  outline: 1px solid var(--color-text-card);
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gallery__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.gallery__item {
+  min-width: 0;
+  min-height: 0;
+}
+
+.gallery__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  min-height: 668px;
+}
+
+.footer__title {
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 83%;
+  font-weight: 700;
+  font-family: inherit;
+  padding: 0 10px;
+  color: #db00ff;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+@media (width >= 768px) {
+  .decorated-zone::before {
+    top: 20px;
+    right: 20px;
+  }
+  .decorated-zone::after {
+    bottom: 20px;
+    left: 20px;
+  }
+  .header {
+    min-height: 1024px;
+    padding: 20px;
+    margin-bottom: 60px;
+  }
+  .header__decorated-text {
+    top: 20px;
+    right: 29px;
+  }
+  .header__title,
+  .footer__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+  .header__title {
+    margin-left: -20px;
+  }
+  .header__text {
+    width: 50%;
+  }
+  .content {
+    gap: 80px;
+    padding: 0 20px;
+    margin-bottom: 60px;
+  }
+  .section {
+    grid-template-columns: 1fr 2fr;
+  }
+  .section__content {
+    grid-column: 2;
+  }
+  .section_type_what .section__content {
+    grid-column: 1 / -1;
+  }
+  .gallery {
+    gap: 20px;
+  }
+  .gallery__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .gallery__item:nth-child(1) {
+    grid-column: span 2;
+  }
+  .gallery__item:nth-child(2) {
+    grid-row: span 2;
+  }
+  .gallery__item:nth-child(3) {
+    grid-row: span 2;
+  }
+  .gallery__item:nth-child(5) {
+    grid-column: span 2;
+  }
+  .footer {
+    min-height: 1024px;
+    padding: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  .header {
+    min-height: 768px;
+  }
+  .header__theme-menu {
+    justify-self: center;
+    align-self: start;
+  }
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+  .section {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .section__content {
+    grid-column: span 2;
+  }
+  .section_type_what .section__content {
+    grid-column: 1 / -1;
+  }
+  .section__content_columns {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footer {
+    min-height: 768px;
+  }
 }
