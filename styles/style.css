@@ -26,11 +26,26 @@
   height: 25px;
 }
 
+.decorated-zone::before,
+.decorated-zone::after {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 25px;
+}
+
 .decorated-zone::before {
   top: 10px;
   right: 10px;
   border-top: 1px solid var(--accent-color);
   border-right: 1px solid var(--accent-color);
+}
+
+.decorated-zone::after {
+  bottom: 10px;
+  left: 10px;
+  border-bottom: 1px solid var(--accent-color);
+  border-left: 1px solid var(--accent-color);
 }
 
 .header {
@@ -127,13 +142,6 @@
   font-weight: 700;
   font-size: 18px;
   line-height: 23.4px;
-}
-
-.decorated-zone::after {
-  bottom: 10px;
-  left: 10px;
-  border-bottom: 1px solid var(--accent-color);
-  border-left: 1px solid var(--accent-color);
 }
 
 .content {
