@@ -17,15 +17,19 @@
   .header__decorated-text{
     display: flex;
   }
+
   .header__decorated-text::before{
     display: flex;
   }
+
   .header__theme-menu-button:hover {
     border-bottom-color: currentColor;  
   }
+
   .header__theme-menu-button:focus-visible {
     border-color: rgb(255 0 112 / 0.4);
   }
+  
   .header__theme-menu-button_active {
     border-color: currentColor;
   }
