@@ -10,33 +10,13 @@
     чем стили в медиазапросе предпочтений пользователя
   */
   --cover-image: url(../images/cover-image-light.png);
+  --background-color: #fff1f7;
   --accent-color: #353430;
   --color-text-card: #353430;
   --color-title: #FFC2E6;
   --bacground-title-decor: #FF8DCB;
-  .card__link {
-    text-shadow: 2px 2px 0 var(--bacground-title-decor);
-  }
-
-  .header__decorated-text {
-    display: none;
-  }
-
-  .header__decorated-text:before {
-    display: none;
-  }
-
-  .header__theme-menu-button:hover {
-    border-bottom-color: currentColor;
-  }
-
-  .header__theme-menu-button:focus-visible {
-    border-color: rgba(53, 52, 48, 0.4);
-  }
-
-  .header__theme-menu-button_active {
-    border-color: currentColor;
-  }
+  --hover-border-color: rgba(53, 52, 48, 0.4);
+  --rec-display: none;
 }
 
 
@@ -47,33 +27,7 @@
     --color-text-card: #353430;
     --color-title: #FFC2E6;
     --bacground-title-decor: #FF8DCB;
-    .card__link {
-      text-shadow: 2px 2px 0 var(--bacground-title-decor);
-    }
-
-    .header__decorated-text {
-    display: none;
-    }
-
-    .header__decorated-text:before {
-      display: none;
-    }
-
-    .header__theme-menu-button:hover {
-      border-bottom-color: currentColor;
-    }
-
-    .header__theme-menu-button:focus-visible {
-      border-color: rgba(53, 52, 48, 0.4);
-    }
-    
-    .header__theme-menu-button_active {
-      border-color: currentColor;
-    }
+    --hover-border-color: rgba(53, 52, 48, 0.4);
+    --rec-display: none;
   }
 }
-
-
-
-
-
